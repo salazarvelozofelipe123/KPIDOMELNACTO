@@ -3,7 +3,7 @@
   "municipality": "Nacimiento",
   "program": "DOM en Línea",
   "year": 2026,
-  "updatedAt": "2026-09-04T10:00:00-04:00",
+  "updatedAt": "2026-10-19T10:35:00-03:00",
   "months": [
     {
       "key": "2026-05",
@@ -233,6 +233,88 @@
       ],
       "status": "VALIDADO",
       "note": "Cierre agosto 2026 auditado: 293 admisibles, 34 DOMEL y 19 no admisibles. Reporte DOMEL usado como fuente exclusiva para admisibilidad y canal digital; folios municipales solo para trazabilidad."
+    },
+    {
+      "key": "2026-09",
+      "name": "Septiembre",
+      "total": 201,
+      "domel": 36,
+      "presencial": 165,
+      "digital": 17.9,
+      "noadm": 19,
+      "envios": 55,
+      "certPct": 15.5,
+      "expPct": 33.3,
+      "paretoCert": [
+        {
+          "name": "Permiso y Recepción",
+          "total": 31,
+          "domel": 5
+        },
+        {
+          "name": "Informaciones Previas",
+          "total": 28,
+          "domel": 10
+        },
+        {
+          "name": "Número",
+          "total": 19,
+          "domel": 2
+        },
+        {
+          "name": "Límite Urbano",
+          "total": 18,
+          "domel": 3
+        },
+        {
+          "name": "Correspondencia",
+          "total": 13,
+          "domel": 0
+        }
+      ],
+      "paretoExp": [
+        {
+          "name": "DJ · Ampliación Vivienda Social",
+          "total": 9,
+          "domel": 0
+        },
+        {
+          "name": "PE · Obra Nueva",
+          "total": 7,
+          "domel": 5
+        },
+        {
+          "name": "Recepción definitiva de edificación",
+          "total": 5,
+          "domel": 0
+        },
+        {
+          "name": "PE · Regularización",
+          "total": 3,
+          "domel": 2
+        },
+        {
+          "name": "Modificación de permiso de edificación",
+          "total": 1,
+          "domel": 0
+        }
+      ],
+      "sources": [
+        {
+          "name": "Certificados DOM Año 2026",
+          "location": "Hoja INGRESOS"
+        },
+        {
+          "name": "Permisos de Edificación y Obra Menor",
+          "location": "D. JURADA · EDIFICACIÓN · OBRA MENOR"
+        },
+        {
+          "name": "NACIMIENTO SEPTIEMBRE.xlsx",
+          "location": "Reporte DOMEL mensual"
+        }
+      ],
+      "status": "VALIDADO",
+      "note": "Cierre septiembre 2026 auditado y publicado por instrucción del profesional contraparte: 201 admisibles, 36 DOMEL y 19 no admisibles. El control de calidad usa 55 decisiones del mes; hubo 56 envíos en septiembre y 3 fueron admitidos el 1 de octubre."
     }
   ]
 }
