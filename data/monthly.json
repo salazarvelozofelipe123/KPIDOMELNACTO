@@ -3,7 +3,7 @@
   "municipality": "Nacimiento",
   "program": "DOM en Línea",
   "year": 2026,
-  "updatedAt": "2026-11-04T18:53:10.151Z",
+  "updatedAt": "2026-11-04T18:59:00.520Z",
   "months": [
     {
       "key": "2026-05",
@@ -356,6 +356,11 @@
       ],
       "paretoExp": [
         {
+          "name": "DJ · Ampliación Vivienda Social",
+          "total": 8,
+          "domel": 0
+        },
+        {
           "name": "Regularización",
           "total": 3,
           "domel": 3
@@ -386,7 +391,7 @@
         }
       ],
       "status": "VALIDADO",
-      "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las Declaraciones Juradas se excluyen del Pareto de Expedientes conforme a la metodología validada."
+      "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las Declaraciones Juradas se integran en la sección Expedientes; el Pareto incorpora 8 DJ de ampliación de vivienda social, sin componente DOMEL."
     }
   ]
 }
