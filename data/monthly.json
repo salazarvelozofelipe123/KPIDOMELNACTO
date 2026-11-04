@@ -3,7 +3,7 @@
   "municipality": "Nacimiento",
   "program": "DOM en Línea",
   "year": 2026,
-  "updatedAt": "2026-10-19T10:35:00-03:00",
+  "updatedAt": "2026-11-04T18:53:10.151Z",
   "months": [
     {
       "key": "2026-05",
@@ -315,6 +315,78 @@
       ],
       "status": "VALIDADO",
       "note": "Cierre septiembre 2026 auditado y publicado por instrucción del profesional contraparte: 201 admisibles, 36 DOMEL y 19 no admisibles. El control de calidad usa 55 decisiones del mes; hubo 56 envíos en septiembre y 3 fueron admitidos el 1 de octubre."
+    },
+    {
+      "key": "2026-10",
+      "name": "Octubre",
+      "total": 153,
+      "domel": 37,
+      "presencial": 116,
+      "digital": 24.2,
+      "noadm": 15,
+      "envios": 52,
+      "certPct": 23.5,
+      "expPct": 28.6,
+      "paretoCert": [
+        {
+          "name": "Informaciones Previas",
+          "total": 41,
+          "domel": 16
+        },
+        {
+          "name": "Zonificación",
+          "total": 19,
+          "domel": 0
+        },
+        {
+          "name": "Permiso y Recepción",
+          "total": 19,
+          "domel": 2
+        },
+        {
+          "name": "Número",
+          "total": 16,
+          "domel": 3
+        },
+        {
+          "name": "Afectación a Utilidad Pública",
+          "total": 11,
+          "domel": 8
+        }
+      ],
+      "paretoExp": [
+        {
+          "name": "Regularización",
+          "total": 3,
+          "domel": 3
+        },
+        {
+          "name": "Modificación de permiso de edificación",
+          "total": 3,
+          "domel": 1
+        },
+        {
+          "name": "Recepciones definitivas",
+          "total": 3,
+          "domel": 2
+        }
+      ],
+      "sources": [
+        {
+          "name": "Certificados DOM Año 2026",
+          "location": "Hoja INGRESOS · excluye Correspondencia y Reclamos"
+        },
+        {
+          "name": "Permisos de Edificación y Obra Menor",
+          "location": "D. JURADA · EDIFICACIÓN · OBRA MENOR"
+        },
+        {
+          "name": "NACIMIENTO - OCTUBRE - DOMEL.xlsx",
+          "location": "Reporte DOMEL mensual"
+        }
+      ],
+      "status": "VALIDADO",
+      "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las Declaraciones Juradas se excluyen del Pareto de Expedientes conforme a la metodología validada."
     }
   ]
 }
