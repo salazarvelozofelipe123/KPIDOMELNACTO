@@ -3,7 +3,7 @@
   "municipality": "Nacimiento",
   "program": "DOM en Línea",
   "year": 2026,
-  "updatedAt": "2026-11-04T18:59:00.520Z",
+  "updatedAt": "2026-11-04T19:25:17.679Z",
   "months": [
     {
       "key": "2026-05",
@@ -374,6 +374,11 @@
           "name": "Recepciones definitivas",
           "total": 3,
           "domel": 2
+        },
+        {
+          "name": "DJ · Construcción zona catástrofe",
+          "total": 2,
+          "domel": 0
         }
       ],
       "sources": [
@@ -391,7 +396,7 @@
         }
       ],
       "status": "VALIDADO",
-      "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las Declaraciones Juradas se integran en la sección Expedientes; el Pareto incorpora 8 DJ de ampliación de vivienda social, sin componente DOMEL."
+      "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las 10 Declaraciones Juradas se integran en Expedientes: 8 de ampliación de vivienda social y 2 de construcción en zona de catástrofe, todas presenciales/internas."
     }
   ]
 }
