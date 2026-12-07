@@ -3,7 +3,7 @@
   "municipality": "Nacimiento",
   "program": "DOM en Línea",
   "year": 2026,
-  "updatedAt": "2026-11-04T19:25:17.679Z",
+  "updatedAt": "2026-12-07T16:47:46.554Z",
   "months": [
     {
       "key": "2026-05",
@@ -397,6 +397,92 @@
       ],
       "status": "VALIDADO",
       "note": "Cierre octubre 2026 auditado y validado por el profesional contraparte: 153 admisibles, 37 DOMEL y 15 no admisibles. El universo analítico excluye Correspondencia y Reclamos. Las 10 Declaraciones Juradas se integran en Expedientes: 8 de ampliación de vivienda social y 2 de construcción en zona de catástrofe, todas presenciales/internas."
+    },
+    {
+      "key": "2026-11",
+      "name": "Noviembre",
+      "total": 162,
+      "domel": 25,
+      "presencial": 137,
+      "digital": 15.4,
+      "noadm": 13,
+      "envios": 38,
+      "certPct": 13.2,
+      "expPct": 24.2,
+      "paretoCert": [
+        {
+          "name": "Informaciones Previas",
+          "total": 32,
+          "domel": 12
+        },
+        {
+          "name": "Número",
+          "total": 23,
+          "domel": 1
+        },
+        {
+          "name": "Otros Certificados",
+          "total": 15,
+          "domel": 2
+        },
+        {
+          "name": "Permiso y Recepción",
+          "total": 14,
+          "domel": 2
+        },
+        {
+          "name": "Zonificación",
+          "total": 14,
+          "domel": 0
+        }
+      ],
+      "paretoExp": [
+        {
+          "name": "DJ · Ampliación vivienda social",
+          "total": 6,
+          "domel": 0
+        },
+        {
+          "name": "PE · Obra nueva",
+          "total": 6,
+          "domel": 3
+        },
+        {
+          "name": "Recepción definitiva de edificación",
+          "total": 5,
+          "domel": 0
+        },
+        {
+          "name": "PE · Regularización",
+          "total": 4,
+          "domel": 1
+        },
+        {
+          "name": "DJ · Ampliación hasta 100 m²",
+          "total": 3,
+          "domel": 0
+        }
+      ],
+      "sources": [
+        {
+          "name": "Certificados DOM Año 2026",
+          "location": "Hoja INGRESOS · excluye Correspondencia y Reclamos"
+        },
+        {
+          "name": "Permisos de Edificación y Obra Menor",
+          "location": "D. JURADA · EDIFICACIÓN · OBRA MENOR"
+        },
+        {
+          "name": "NACIMIENTO - NOVIEMBRE.xlsx",
+          "location": "Reporte DOMEL mensual"
+        },
+        {
+          "name": "RESUMEN_INE_NOVIEMBRE_2026.xlsx",
+          "location": "Control complementario de auditoría"
+        }
+      ],
+      "status": "VALIDADO",
+      "note": "Cierre noviembre 2026 auditado y validado por el profesional contraparte: 162 admisibles, 25 DOMEL y 13 no admisibles. Correspondencia y Reclamos se excluyen del universo. Las 10 Declaraciones Juradas se integran en Expedientes, desagregadas por tipología y todas presenciales/internas por indisponibilidad en DOMEL."
     }
   ]
 }
